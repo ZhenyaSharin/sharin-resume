@@ -1,0 +1,61 @@
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/Inter-Regular.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url("../fonts/OpenSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("../fonts/helvetica_regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Irish Grover";
+  src: url("../fonts/Irish-Grover-Regular.otf") format("truetype");
+}
+
+@font-face {
+  font-family: "Jost Regular";
+  src: url("../fonts/Jost-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Jost Bold";
+  src: url("../fonts/Jost-Bold.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MissionGtRCondensed";
+  src: url("../fonts/MissionGtRCondensed-rA0A.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MissionGtR";
+  src: url("../fonts/MissionGtR-Y0Vv.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MissionGtRCondensedItalic";
+  src: url("../fonts/MissionGtRCondensedItalic-MGBr.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "MissionGtRItalic";
+  src: url("../fonts/MissionGtRItalic-70YA.ttf") format("truetype");
+}
+
+// fonts
+
+$helv: "Helvetica";
+$irGr: "Irish Grover";
+$inter: "Inter";
+$jostReg: "Jost Regular";
+$jostBold: "Jost Bold";
+
+$missCond: "MissionGtRCondensed";
+$missCondItal: "MissionGtRCondensedItalic";
+$missItal: "MissionGtRItalic";
