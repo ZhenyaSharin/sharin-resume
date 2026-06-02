@@ -12,7 +12,7 @@
                                 Контактная Информация
                             </div>
                             <div class="row my-2">
-                                <div class="col-3 ta-right">
+                                <div class="px-0 col-3 ta-right">
                                     <i class="fas fa-phone fa-2x"/>&nbsp;<i class="fa-brands fa-telegram fa-2x"/>
                                 </div>
                                 <div class="col-9">
@@ -221,7 +221,7 @@
                         </ul>
                     </div>
                 </div>
-                <div class="row mt-4 mainrow__exp">
+                <div class="row  mainrow__exp">
                     <div id="experience" class="col-md-12 mainrow__exp_title" ref="experience">
                         Опыт работы
                     </div>
@@ -229,7 +229,7 @@
                         <VueExpItem :data="item"/>
                     </template>
                 </div>
-                <div id="education" class="my-4 mainrow__univ" ref="education">
+                <div id="education" class="my-2 mainrow__univ" ref="education">
                     <div class="row">
                         <div class="col-md-12 mainrow__exp_title">
                             Образование
