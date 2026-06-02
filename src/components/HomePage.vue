@@ -79,7 +79,7 @@
                             </div>
                             <div class="mainrow__pic__recommends_item">
                                 <div class="font-bold recommends_item__name">
-                                    Прищепа Владимир Анатольевич
+                                    Пупышев Михаил Юрьевич
                                 </div>
                                 <div class="recommends_item__position">
                                     Начальник Центра разработки программного обеспечения

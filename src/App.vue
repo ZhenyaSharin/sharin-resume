@@ -1,8 +1,8 @@
 <template>
-    <VueHeader/>
+    <!-- <VueHeader/> -->
+<!--     <br/>
     <br/>
-    <br/>
-    <br/>
+    <br/> -->
     <main class="d-flex flex-column justify-content-center align-items-center">
         <HomePage/>
     </main>
